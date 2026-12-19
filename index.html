@@ -134,6 +134,16 @@ blockquote::before{content:"";display:block;width:56px;height:4px;background:var
 .archive figure{flex:0 0 auto;margin:0;scroll-snap-align:start}
 .archive img{height:min(420px,60vh);width:auto;border-radius:3px}
 .archive figcaption{font-size:15px;color:var(--mute);margin-top:10px}
+.wall{columns:3 240px;column-gap:30px}
+.wall figure{break-inside:avoid;margin:0 0 38px;position:relative;display:inline-block;width:100%}
+.wall img{width:100%;height:auto;display:block;border-radius:2px}
+.wall figcaption{font-size:14px;color:var(--mute);margin-top:9px}
+.wall figure:nth-child(4n+1) img{transform:rotate(-1.1deg)}
+.wall figure:nth-child(4n+3) img{transform:rotate(.9deg)}
+.wall figure:nth-child(3n+2)::before{content:"";position:absolute;z-index:2;top:-10px;left:50%;width:78px;height:22px;transform:translateX(-50%) rotate(-4deg);background:rgba(236,226,198,.85);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.wall figure:nth-child(5n)::before{content:"";position:absolute;z-index:2;top:-9px;right:8%;width:64px;height:20px;transform:rotate(6deg);background:rgba(236,226,198,.85);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+@media(max-width:800px){.wall{columns:2 140px;column-gap:16px}.wall figure{margin-bottom:26px}.wall figcaption{font-size:13px}}
+.paint{height:clamp(44px,7vw,92px);background:url(img/paint-strip.jpg) center/cover}
 .anav{display:flex;gap:10px;margin-top:16px}
 .anav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--ink);background:transparent;color:inherit;font-size:18px;cursor:pointer}
 
@@ -282,6 +292,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
+<div class="paint" aria-hidden="true"></div>
 <section class="dark" id="experiences">
   <div class="wrap">
     <div class="group"><h2>Studio Experiences</h2></div>
@@ -341,8 +352,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section id="archive" style="padding-top:0">
   <div class="wrap">
     <div class="group"><h2>Studio Archive</h2></div>
-    <div class="archive" id="arch" tabindex="0" aria-label="Studio archive"></div>
-    <div class="anav"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div>
+    <div class="wall" id="arch" aria-label="Studio archive"></div>
   </div>
 </section>
 
@@ -392,6 +402,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
+<div class="paint" aria-hidden="true"></div>
 <footer><div class="wrap"><span>© The Art Colony Events L.L.C.</span><span>Al Raha Canal, Abu Dhabi</span></div></footer>
 
 <a class="wa" data-wa="Hello! I'd like to know more about The Art Colony." href="#visit" aria-label="WhatsApp The Art Colony">
@@ -407,19 +418,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
   const arch = [
     ['mushrooms.jpg','Costume, cardboard and play'],
+    ['w-beans.jpg','Seeds, beans and glue'],
     ['sculptures.jpg','Papier-mâché creatures'],
-    ['white-sculptures.jpg','Plaster forms, in progress'],
+    ['w-fabric.jpg','Fabric collage on a cardboard form'],
     ['toddler-wall.jpg','Cardboard wall installation, The Little Colony'],
+    ['w-cat.jpg','A cardboard cat'],
+    ['w-red.jpg','Painting a papier-mâché creature'],
+    ['little-colony.jpg','Shells, stones and clay'],
+    ['w-dough.jpg','Playdough and bottle caps'],
     ['easel.jpg','Collaborative wall drawing'],
-    ['construction.jpg','Cardboard architecture'],
-    ['little-colony.jpg','Shells, stones and clay: a sensory investigation']
+    ['construction.jpg','Cardboard architecture']
   ];
   const el = document.getElementById('arch');
   el.innerHTML = arch.map(([f,c]) => `<figure><img src="img/${f}" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
-  const step = d => el.scrollBy({left: d * 340, behavior: 'smooth'});
-  document.getElementById('prev').addEventListener('click', () => step(-1));
-  document.getElementById('next').addEventListener('click', () => step(1));
-  el.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
 }
 </script>
 </body>
