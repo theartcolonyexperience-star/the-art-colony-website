@@ -67,7 +67,7 @@ header .btn{min-height:42px;padding:0 18px;font-size:15px}
 /* intro */
 .intro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;align-items:center}
 .intro h2 span{display:block}
-.intro h2 span:last-child{box-shadow:inset 0 -.28em 0 var(--y);justify-self:start;display:inline}
+.intro h2 span:last-child{justify-self:start;display:inline;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 11C40 5 85 14 122 8S182 6 198 10L196 17C158 13 118 19 78 16S28 18 4 18Z' fill='%23f5b300'/%3E%3C/svg%3E") no-repeat left 96%/100% .38em;padding-bottom:.06em}
 @media(max-width:800px){.intro{grid-template-columns:minmax(0,1fr);gap:36px}.intro .pic{justify-self:stretch!important}}
 
 /* group headings */
@@ -79,6 +79,14 @@ header .btn{min-height:42px;padding:0 18px;font-size:15px}
 .feature.flip .pic{order:2}
 .feature .txt{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
 .pic img{border-radius:3px}
+.pic{position:relative}
+.tape::before{content:"";position:absolute;z-index:2;top:-11px;left:50%;width:92px;height:24px;transform:translateX(-50%) rotate(-3deg);background:rgba(236,226,198,.85);box-shadow:0 1px 2px rgba(0,0,0,.15);pointer-events:none}
+.tape-r::before{left:78%;transform:translateX(-50%) rotate(5deg)}
+.tilt-l img{transform:rotate(-1.2deg)}
+.tilt-r img{transform:rotate(1deg)}
+.archive figure:nth-child(even){margin-top:26px}
+.archive figure:nth-child(3n) img{transform:rotate(.8deg)}
+.archive figure:nth-child(3n+1) img{transform:rotate(-.6deg)}
 
 .facts{list-style:none;padding:0;margin:0;width:100%;border-top:1px solid var(--line)}
 .facts li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
@@ -212,7 +220,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <h2><span>Artistic exploration.</span><span>Individual expression.</span><span>Creative freedom.</span></h2>
       <p class="body" style="margin-top:28px">At The Art Colony, artistic skills are developed through experimentation, meaningful creative experiences and the freedom to explore one's own ideas.</p>
     </div>
-    <div class="pic narrow r r-sq" ><img style="object-position:center 60%" src="img/paint-me.jpg" alt="'Paint me!' written on the studio's white brick wall" loading="lazy"></div>
+    <div class="pic narrow r r-sq tape tilt-l"><img style="object-position:center 60%" src="img/paint-me.jpg" alt="'Paint me!' written on the studio's white brick wall" loading="lazy"></div>
   </div>
 </section>
 
@@ -225,7 +233,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="txt">
         <div class="kicker">18 months – 4 years, with a parent</div>
         <h3>The Little Colony</h3>
-        <p class="body">Sensory exploration and open-ended art, at their own pace.</p>
+        <p class="body">Sensory play, open-ended art and material discovery, with you beside them.</p>
         <ul class="facts">
           <li><div><b>Wednesdays</b><span><i>10–11:30 am</i> · <i>from 13 Jan</i></span></div><em>AED 1,500</em></li>
         </ul>
@@ -238,7 +246,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="txt">
         <div class="kicker">Ages 5 to 11+ · 10 weeks</div>
         <h3>After-School Studio</h3>
-        <p class="body">Materials, techniques and contemporary artists. Each term ends in an exhibition.</p>
+        <p class="body">Children explore materials, techniques and creative processes, and learn to express their own ideas. Every term ends with a curated exhibition.</p>
         <ul class="facts">
           <li><div><b>Ages 5–7</b><span><i>Thursdays 5–6:30 pm</i> · <i>from 14 Jan</i></span></div><em>AED 2,200</em></li>
           <li><div><b>Ages 8–10</b><span><i>Wednesdays 5–7 pm</i> · <i>from 13 Jan</i></span></div><em>AED 2,500</em></li>
@@ -251,10 +259,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
     <div class="twin">
       <article>
-        <div class="pic r r-43"><img style="object-position:center 70%" src="img/white-sculptures.jpg" alt="Plaster sculptures in progress on a paint-covered table" loading="lazy"></div>
+        <div class="pic r r-43 tape tape-r"><img style="object-position:center 70%" src="img/white-sculptures.jpg" alt="Plaster sculptures in progress on a paint-covered table" loading="lazy"></div>
         <div class="kicker">Ages 15+ · 6 sessions</div>
         <h3>Teen Studio</h3>
-        <p class="body">Young artists discovering their own voice.</p>
+        <p class="body">For young artists ready to experiment, build their skills and find their own voice.</p>
         <ul class="facts">
           <li><div><b>Mondays</b><span><i>6–8 pm</i> · <i>from 11 Jan</i></span></div><em>AED 1,500</em></li>
         </ul>
@@ -264,7 +272,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="pic r r-43"><img src="img/homeschool.jpg" alt="A painted papier-mâché sculpture, with a child painting at the studio table" loading="lazy"></div>
         <div class="kicker">For homeschooled children · 6 sessions</div>
         <h3>Homeschool Studio</h3>
-        <p class="body">Creative projects in a small group.</p>
+        <p class="body">Meaningful projects in a small group, with room to experiment and think independently.</p>
         <ul class="facts">
           <li><div><b>Thursdays</b><span><i>10 am – 12 pm</i> · <i>from 14 Jan</i></span></div><em>AED 1,500</em></li>
         </ul>
@@ -282,12 +290,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="slot">
         <div class="kicker">All ages · under 10s with an adult</div>
         <h3>Saturday Morning Studio</h3>
+        <p class="body">An artist-led morning where children and grown-ups make art side by side.</p>
         <ul class="facts"><li><div><b>Saturdays</b><span><i>10:30 am – 12 pm</i></span></div><em>AED 180</em></li></ul>
         <a class="btn" href="https://airtable.com/appt6WPzzsmXzYoCo/pagmpK7M0VfYqUqRU/form" target="_blank" rel="noopener">Book a morning</a>
       </div>
       <div class="slot">
         <div class="kicker">Adults 18+</div>
         <h3>Saturday Evening Studio</h3>
+        <p class="body">An artist-led evening for adults. Everyone makes their own work, not a copy.</p>
         <ul class="facts"><li><div><b>Saturdays</b><span><i>6–8 pm</i></span></div><em>AED 220</em></li></ul>
         <a class="btn" href="https://airtable.com/appt6WPzzsmXzYoCo/pagmpK7M0VfYqUqRU/form" target="_blank" rel="noopener">Book an evening</a>
       </div>
@@ -309,7 +319,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <section id="exhibition" style="padding-top:0">
   <div class="wrap exhib">
-    <div class="pic r r-43"><img style="object-position:center 55%" src="img/sculptures.jpg" alt="Finished papier-mâché sculptures in front of the studio mural" loading="lazy"></div>
+    <div class="pic r r-43 tape tilt-r"><img style="object-position:center 55%" src="img/sculptures.jpg" alt="Finished papier-mâché sculptures in front of the studio mural" loading="lazy"></div>
     <div>
       <h2>From studio to exhibition.</h2>
       <p class="body" style="margin-top:18px">At the end of each After-School Studio term, young artists take part in a curated exhibition, experiencing what it means to be an artist and sharing their creative journey with family and friends.</p>
@@ -340,12 +350,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <div class="group"><h2>Events &amp; Collaborations</h2></div>
     <div class="events">
-      <div class="pic r r-32"><img src="img/pour.jpg" alt="A vivid acrylic pour painting made in the studio" loading="lazy"></div>
+      <div class="pic r r-32 tape tape-r"><img src="img/pour.jpg" alt="A vivid acrylic pour painting made in the studio" loading="lazy"></div>
       <div>
-        <div class="erow"><h3>Birthdays</h3><p>Private studio celebrations.</p><span class="links"><a class="link" href="https://airtable.com/appt6WPzzsmXzYoCo/pagOz9lz6UJaqpVtt/form" target="_blank" rel="noopener">Ages 5+</a><a class="link" href="https://airtable.com/appt6WPzzsmXzYoCo/pagBZQwdhXB251A6B/form" target="_blank" rel="noopener">Ages 2–4</a></span></div>
-        <div class="erow"><h3>Private events</h3><p>Tailored artistic experiences.</p><a class="link" data-wa="Hello! I'd like to ask about a private event." href="#visit">Enquire</a></div>
-        <div class="erow"><h3>Schools</h3><p>Visits and projects for school groups.</p><a class="link" data-wa="Hello! I'm contacting you on behalf of a school." href="#visit">Enquire</a></div>
-        <div class="erow"><h3>Corporate collaborations</h3><p>Creative work with organisations.</p><a class="link" data-wa="Hello! I'd like to discuss a corporate collaboration." href="#visit">Enquire</a></div>
+        <div class="erow"><h3>Birthdays</h3><p>Private, two-hour studio experiences.</p><span class="links"><a class="link" href="https://airtable.com/appt6WPzzsmXzYoCo/pagOz9lz6UJaqpVtt/form" target="_blank" rel="noopener">Ages 5+</a><a class="link" href="https://airtable.com/appt6WPzzsmXzYoCo/pagBZQwdhXB251A6B/form" target="_blank" rel="noopener">Ages 2–4</a></span></div>
+        <div class="erow"><h3>Private events</h3><p>Art experiences personalised for your occasion.</p><a class="link" data-wa="Hello! I'd like to ask about a private event." href="#visit">Enquire</a></div>
+        <div class="erow"><h3>Schools</h3><p>Studio visits and art projects for schools.</p><a class="link" data-wa="Hello! I'm contacting you on behalf of a school." href="#visit">Enquire</a></div>
+        <div class="erow"><h3>Corporate collaborations</h3><p>Creative projects with companies and brands.</p><a class="link" data-wa="Hello! I'd like to discuss a corporate collaboration." href="#visit">Enquire</a></div>
       </div>
     </div>
   </div>
@@ -356,7 +366,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <img src="img/giftcard-front.jpg" alt="The Art Colony Gift Card" loading="lazy">
     <div class="txt">
       <h2>The Art Colony Gift Card</h2>
-      <p class="body">Any amount from AED 180. Valid 12 months.</p>
+      <p class="body">A creative gift for any occasion. Any amount from AED 180, valid 12 months.</p>
       <a class="btn" data-wa="Hello! I'd like to order a Gift Card." href="#visit">Order a Gift Card</a>
     </div>
   </div>
