@@ -4,230 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Art Colony</title>
-<meta name="claude:search" content="Homepage for an independent contemporary art studio for children, teens and adults. Visitors read the studio's philosophy, browse art programmes, Saturday studio sessions and events, see an archive of student work and contact the studio. Calm editorial layout in white, black and sunflower yellow, led by the studio's own photography.">
+<meta name="description" content="An independent, contemporary art studio at Al Raha Canal, Abu Dhabi, where children, teens and adults explore, experiment and develop their own artistic expression.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--y:#f5b300;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#f2f0ea);--mute:light-dark(#46443f,#c2beb5);--stone:light-dark(#f5f3ef,#1b1a18);--line:light-dark(#dedad2,#33312d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:400;line-height:1.1;margin:0;letter-spacing:-.01em}
-h1{font-size:clamp(40px,7vw,76px)}
-h2{font-size:clamp(30px,4.4vw,48px)}
-h3{font-size:clamp(24px,2.6vw,30px)}
-p{margin:0}
-a{color:inherit}
-img{display:block;width:100%;height:auto}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-.kicker{font-size:15px;color:var(--mute);margin-bottom:14px}
-.voice blockquote{margin:0;max-width:760px;font-size:clamp(19px,2.4vw,24px);line-height:1.55;font-weight:400}
-.voice blockquote p{margin:0 0 14px}
-.voice .who{margin-top:18px;color:var(--mute);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
-.voice .stars{color:var(--y);letter-spacing:2px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;background:transparent;color:var(--ink);border:1.5px solid var(--ink);text-decoration:none;font-weight:400;font-size:15px;transition:background .2s,color .2s}
-.btn:hover{background:var(--y);border-color:var(--y);color:#111}
-.btn.y{border-color:var(--y);box-shadow:inset 0 -3px 0 var(--y)}
-.link{font-weight:500;text-decoration:none;border-bottom:2px solid var(--y);padding-bottom:2px}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--y);outline-offset:3px}
-.body{color:var(--mute);max-width:44ch}
-section{padding:88px 0}
-@media(max-width:700px){section{padding:60px 0}}
-
-/* header */
-header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;gap:22px;height:80px}
-.logo img{width:64px;height:64px;border-radius:50%}
-header nav{display:flex;gap:24px;margin-left:auto;font-size:15px;font-weight:500}
-header nav a{text-decoration:none}
-header nav a:hover{box-shadow:inset 0 -2px 0 var(--y)}
-header .btn{min-height:42px;padding:0 18px;font-size:15px}
-.menu{display:none;margin-left:auto;position:relative}
-.menu summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500;padding:0 6px}
-.menu summary::-webkit-details-marker{display:none}
-.menu div{position:absolute;right:0;top:52px;background:var(--bg);border:1px solid var(--line);padding:10px 0;width:230px;display:flex;flex-direction:column}
-.menu div a{padding:12px 20px;text-decoration:none}
-@media(max-width:920px){header nav,header .btn{display:none}.menu{display:block}}
-
-/* hero */
-.hero{position:relative;height:min(78vh,760px);min-height:420px;color:#fff;overflow:hidden}
-.hero picture{position:absolute;inset:0}.hero img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:center 30%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.25) 40%,rgba(0,0,0,.8) 100%)}
-.hero h1,.hero p{text-shadow:0 2px 14px rgba(0,0,0,.45)}
-.hero .btn{color:#fff;border-color:#fff;box-shadow:none}
-.hero .btn:hover{color:#111}
-.hero .wrap{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:52px;gap:16px}
-.hero p{font-size:clamp(17px,2vw,20px);max-width:44ch}
-.hero .btn{align-self:flex-start;margin-top:6px}
-@media(max-width:700px){.hero{height:min(60vh,500px);min-height:380px}.hero .wrap{padding-bottom:32px}}
-
-/* intro */
-.intro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;align-items:center}
-.intro h2 span{display:block}
-.intro h2 span:last-child{justify-self:start;display:inline;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 11C40 5 85 14 122 8S182 6 198 10L196 17C158 13 118 19 78 16S28 18 4 18Z' fill='%23f5b300'/%3E%3C/svg%3E") no-repeat left 96%/100% .38em;padding-bottom:.06em}
-@media(max-width:800px){.intro{grid-template-columns:minmax(0,1fr);gap:36px}.intro .pic{justify-self:stretch!important}}
-
-/* group headings */
-.group{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:56px}
-.group p{color:var(--mute)}
-
-/* programme layouts */
-.feature{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;align-items:center;margin-bottom:96px}
-.feature.flip .pic{order:2}
-.feature .txt{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
-.pic img{border-radius:3px}
-h1,h2,h3{text-wrap:balance}
-.pic{position:relative}
-.tape::before{content:"";position:absolute;z-index:2;top:-11px;left:50%;width:92px;height:24px;transform:translateX(-50%) rotate(-3deg);background:rgba(236,226,198,.85);box-shadow:0 1px 2px rgba(0,0,0,.15);pointer-events:none}
-.tape-r::before{left:78%;transform:translateX(-50%) rotate(5deg)}
-.tilt-l img{transform:rotate(-1.2deg)}
-.tilt-r img{transform:rotate(1deg)}
-.archive figure:nth-child(even){margin-top:26px}
-.archive figure:nth-child(3n) img{transform:rotate(.8deg)}
-.archive figure:nth-child(3n+1) img{transform:rotate(-.6deg)}
-
-.facts{list-style:none;padding:0;margin:0;width:100%;border-top:1px solid var(--line)}
-.facts li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
-.facts li div{display:flex;flex-direction:column}
-.facts b{font-weight:500}
-.facts span{color:var(--mute);font-size:15px}
-.facts i,.facts em{font-style:normal;white-space:nowrap}
-.facts em{font-weight:500}
-.dark .facts span{color:#c9c5bb}
-.small{font-size:15px;color:var(--mute)}
-@media(max-width:800px){.feature,.feature.flip{grid-template-columns:minmax(0,1fr);gap:26px;margin-bottom:72px}.feature.flip .pic{order:0}.pic.narrow{max-width:none}}
-
-.twin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px}
-.twin article{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-.twin .pic{margin-bottom:8px;width:100%}
-@media(max-width:800px){.twin{grid-template-columns:minmax(0,1fr);gap:64px}}
-
-/* experiences */
-.dark{background:#111;color:#f2f0ea}
-.dark .group{border-color:#333}
-.dark .group p,.dark .small,.dark .body,.dark .kicker{color:#c9c5bb}
-.dark .btn{color:#f2f0ea;border-color:var(--y)}
-.dark .wide img{border-radius:3px}
-.slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;margin-top:48px}
-.slot{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
-.slot .facts{border-color:#333}
-.slot .facts li{border-color:#333}
-@media(max-width:800px){.slots{grid-template-columns:minmax(0,1fr);gap:48px;margin-top:36px}}
-
-/* philosophy */
-.philo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;align-items:center}
-.portrait{aspect-ratio:4/5;border-radius:3px;background:var(--stone);border:1px dashed var(--line);display:grid;place-items:center;text-align:center;padding:24px;color:var(--mute);font-size:15px}
-blockquote{margin:0 0 24px;font-size:clamp(28px,3.8vw,44px);line-height:1.15}
-blockquote::before{content:"";display:block;width:56px;height:4px;background:var(--y);margin-bottom:24px}
-.sig{margin-top:24px}
-.sig b{font-weight:500;display:block}
-@media(max-width:800px){.philo{grid-template-columns:minmax(0,1fr);gap:32px}.portrait{aspect-ratio:4/3}}
-
-/* exhibition */
-.exhib{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;align-items:center}
-@media(max-width:800px){.exhib{grid-template-columns:minmax(0,1fr);gap:26px}}
-
-/* archive */
-.archive{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;align-items:flex-start}
-.archive figure{flex:0 0 auto;margin:0;scroll-snap-align:start}
-.archive img{height:min(420px,60vh);width:auto;border-radius:3px}
-.archive figcaption{font-size:15px;color:var(--mute);margin-top:10px}
-.wall{columns:3 240px;column-gap:30px}
-.wall figure{break-inside:avoid;margin:0 0 38px;position:relative;display:inline-block;width:100%}
-.wall img{width:100%;height:auto;display:block;border-radius:2px}
-.wall figcaption{font-size:14px;color:var(--mute);margin-top:9px}
-.wall figure:nth-child(4n+1) img{transform:rotate(-1.1deg)}
-.wall figure:nth-child(4n+3) img{transform:rotate(.9deg)}
-.wall figure:nth-child(3n+2)::before{content:"";position:absolute;z-index:2;top:-10px;left:50%;width:78px;height:22px;transform:translateX(-50%) rotate(-4deg);background:rgba(236,226,198,.85);box-shadow:0 1px 2px rgba(0,0,0,.15)}
-.wall figure:nth-child(5n)::before{content:"";position:absolute;z-index:2;top:-9px;right:8%;width:64px;height:20px;transform:rotate(6deg);background:rgba(236,226,198,.85);box-shadow:0 1px 2px rgba(0,0,0,.15)}
-@media(max-width:800px){.wall{columns:2 140px;column-gap:16px}.wall figure{margin-bottom:26px}.wall figcaption{font-size:13px}}
-.paint{height:clamp(44px,7vw,92px);background:url(img/paint-strip.jpg) center/cover}
-.anav{display:flex;gap:10px;margin-top:16px}
-.anav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--ink);background:transparent;color:inherit;font-size:18px;cursor:pointer}
-
-/* events */
-.events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;align-items:center}
-.erow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;padding:22px 0;border-bottom:1px solid var(--line);align-items:center}
-.erow:first-child{border-top:1px solid var(--line)}
-.erow p{grid-column:1;color:var(--mute);font-size:16px}
-.erow > a,.erow .links{grid-column:2;grid-row:1/3}
-.links{display:flex;gap:16px;white-space:nowrap}
-@media(max-width:800px){.events{grid-template-columns:minmax(0,1fr);gap:36px}.erow{grid-template-columns:minmax(0,1fr)}.erow > a,.erow .links{grid-column:1;grid-row:auto;justify-self:start;margin-top:8px}}
-
-/* gift */
-.gift{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;align-items:center}
-.gift img{border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
-.gift .txt{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
-@media(max-width:800px){.gift{grid-template-columns:minmax(0,1fr);gap:32px}}
-
-/* visit */
-.visit{background:var(--stone)}
-.vgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;align-items:center}
-.vlist{display:flex;flex-direction:column;gap:14px;margin:22px 0 26px}
-.vlist div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px}
-.vlist span{color:var(--mute)}
-.vbtns{display:flex;flex-wrap:wrap;gap:12px}
-
-@media(max-width:800px){.vgrid{grid-template-columns:minmax(0,1fr);gap:32px}}
-
-
-/* varied proportions */
-.r img{width:100%;object-fit:cover}
-.r-sq img{aspect-ratio:1/1}
-.r-45 img{aspect-ratio:4/5}
-.r-43 img{aspect-ratio:4/3}
-.r-32 img{aspect-ratio:3/2}
-.r-wide img{aspect-ratio:16/9}
-.archive img{height:min(300px,46vh)}
-footer{padding:28px 0;font-size:14px;color:var(--mute)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-
-.wa{position:fixed;right:16px;bottom:16px;z-index:9;display:none;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--y);color:#111;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-.wa svg{width:28px;height:28px}
-.stay{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.6);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
-.stay.on{opacity:1;visibility:visible}
-.stay .card{position:relative;width:min(440px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--bg);color:var(--ink);border-radius:6px;box-shadow:0 24px 60px rgba(0,0,0,.4);transform:translateY(16px) scale(.98);transition:transform .35s}
-.stay.on .card{transform:none}
-.stay .card>img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px 6px 0 0}
-.stay .in{padding:24px 26px 26px;border-top:4px solid var(--y)}
-.stay h3{font-size:30px;margin:0 0 8px}
-.stay p{color:var(--mute);font-size:16px;line-height:1.55;margin-bottom:18px}
-.stay form{display:flex;flex-direction:column;gap:12px}
-.stay input{width:100%;min-height:50px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
-.stay input:focus{outline:none;border-color:var(--y)}
-.stay .btn{font-family:inherit;justify-content:center;min-height:50px;background:var(--y);border-color:var(--y);color:#111;font-size:16px;font-weight:500;cursor:pointer}
-.stay .no{align-self:center;background:none;border:0;color:var(--mute);font:inherit;font-size:14px;cursor:pointer;padding:6px;text-decoration:underline;text-underline-offset:3px}
-.stay .x{position:absolute;top:10px;right:10px;width:40px;height:40px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:24px;line-height:1;cursor:pointer}
-.stay button:focus-visible,.stay input:focus-visible{outline:3px solid var(--y);outline-offset:2px}
-@media(prefers-reduced-motion:reduce){.stay,.stay .card{transition:none}}
-@media(max-width:920px){.wa{display:flex}}
-</style>
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-
 <header>
   <div class="wrap">
     <a class="logo" href="#top" aria-label="The Art Colony, home"><img src="img/logo.jpg" alt="The Art Colony"></a>
     <nav aria-label="Main">
       <a href="#programmes">Programmes</a>
-      <a href="#experiences">Saturday Studio</a>
-      <a href="#events">Events</a>
       <a href="#philosophy">Philosophy</a>
-      <a href="#archive">Archive</a>
+      <a href="#gift">Gift Card</a>
       <a href="#visit">Visit</a>
     </nav>
-    <a class="btn y" data-wa="Hello! I'd like to know more about The Art Colony." href="#visit">WhatsApp</a>
-    <details class="menu"><summary>Menu</summary><div>
-      <a href="#programmes">Art Programmes</a>
-      <a href="#experiences">Saturday Studio</a>
-      <a href="#events">Events &amp; Collaborations</a>
-      <a href="#philosophy">Philosophy</a>
-      <a href="#archive">Studio Archive</a>
-      <a href="#gift">Gift Card</a>
-      <a href="#visit">Visit &amp; contact</a>
+    <a class="btn y hwa" data-wa="Hello! I'd like to know more about The Art Colony." href="#visit">WhatsApp</a>
+    <details class="menu"><summary><span class="bars" aria-hidden="true"></span>Menu</summary><div>
+      <span class="mh">Programmes</span><a href="little-colony.html">The Little Colony</a><a href="after-school.html">After-School Studio</a><a href="teen-studio.html">Teen Studio</a><a href="homeschool.html">Homeschool Studio</a><a href="saturday-studio.html">Saturday Studio</a><a href="birthdays-events.html">Birthdays &amp; Events</a>
+      <span class="mh">The studio</span><a href="#philosophy">Philosophy</a><a href="#gift">Gift Card</a><a href="#visit">Visit &amp; directions</a>
+      <a class="mwa" data-wa="Hello! I'd like to know more about The Art Colony." href="#visit">Chat on WhatsApp</a>
     </div></details>
   </div>
 </header>
@@ -241,102 +38,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </div>
 
-<section>
-  <div class="wrap intro">
-    <div>
-      <h2><span>Artistic exploration.</span><span>Individual expression.</span><span>Creative freedom.</span></h2>
-      <p class="body" style="margin-top:28px">At The Art Colony, artistic skills are developed through experimentation, meaningful creative experiences and the freedom to explore one's own ideas.</p>
-    </div>
-    <div class="pic narrow r r-sq tape tilt-l"><img style="object-position:center 60%" src="img/paint-me.jpg" alt="'Paint me!' written on the studio's white brick wall" loading="lazy"></div>
+<section class="compact">
+  <div class="wrap intro-c">
+    <h2><span>Artistic exploration.</span><span>Individual expression.</span><span>Creative freedom.</span></h2>
+    <p class="body" style="margin-top:22px">At The Art Colony, artistic skills are developed through experimentation, meaningful creative experiences and the freedom to explore one's own ideas.</p>
   </div>
 </section>
 
-<section id="programmes" style="padding-top:0">
+<section class="compact" id="programmes" style="padding-top:0">
   <div class="wrap">
-    <div class="group"><h2>Art Programmes</h2></div>
-
-    <div class="feature">
-      <div class="pic narrow r r-45"><img style="object-position:center 40%" src="img/fairy.jpg" alt="A toddler exploring paint and materials in the studio" loading="lazy"></div>
-      <div class="txt">
-        <div class="kicker">18 months – 4 years, with a parent</div>
-        <h3>The Little Colony</h3>
-        <p class="body">Sensory play, open-ended art and material discovery, with you beside them.</p>
-        <ul class="facts">
-          <li><div><b>Wednesdays</b><span><i>10–11:30 am</i> · <i>from 13 Jan</i></span></div><em>AED 1,500</em></li>
-        </ul>
-        <a class="btn" href="https://airtable.com/appt6WPzzsmXzYoCo/pagTcbyl4evk1yeLR/form" target="_blank" rel="noopener">Register</a>
-      </div>
-    </div>
-
-    <div class="feature flip">
-      <div class="pic r r-32"><img style="object-position:center 45%" src="img/painting.jpg" alt="A child painting a large canvas on the studio floor" loading="lazy"></div>
-      <div class="txt">
-        <div class="kicker">Ages 5 to 11+ · 10 weeks</div>
-        <h3>After-School Studio</h3>
-        <p class="body">Children explore materials, techniques and creative processes, and learn to express their own ideas. Every term ends with a curated exhibition.</p>
-        <ul class="facts">
-          <li><div><b>Ages 5–7</b><span><i>Thursdays 5–6:30 pm</i> · <i>from 14 Jan</i></span></div><em>AED 2,200</em></li>
-          <li><div><b>Ages 8–10</b><span><i>Wednesdays 5–7 pm</i> · <i>from 13 Jan</i></span></div><em>AED 2,500</em></li>
-          <li><div><b>Ages 11+</b><span><i>Tuesdays 5–7 pm</i> · <i>from 12 Jan</i></span></div><em>AED 2,500</em></li>
-        </ul>
-        <p class="small">Materials included · 10% sibling discount</p>
-        <a class="btn" href="https://airtable.com/appt6WPzzsmXzYoCo/pagb4pkrRTLOTGKCv/form" target="_blank" rel="noopener">Register</a>
-      </div>
-    </div>
-
-    <div class="twin">
-      <article>
-        <div class="pic r r-43 tape tape-r"><img style="object-position:center 70%" src="img/white-sculptures.jpg" alt="Plaster sculptures in progress on a paint-covered table" loading="lazy"></div>
-        <div class="kicker">Ages 15+ · 6 sessions</div>
-        <h3>Teen Studio</h3>
-        <p class="body">For young artists ready to experiment, build their skills and find their own voice.</p>
-        <ul class="facts">
-          <li><div><b>Mondays</b><span><i>6–8 pm</i> · <i>from 11 Jan</i></span></div><em>AED 1,500</em></li>
-        </ul>
-        <a class="link" href="https://airtable.com/appt6WPzzsmXzYoCo/pag4Xwv6L9coOobZG/form" target="_blank" rel="noopener">Register</a>
-      </article>
-      <article>
-        <div class="pic r r-43"><img src="img/homeschool.jpg" alt="A painted papier-mâché sculpture, with a child painting at the studio table" loading="lazy"></div>
-        <div class="kicker">For homeschooled children · 6 sessions</div>
-        <h3>Homeschool Studio</h3>
-        <p class="body">Meaningful projects in a small group, with room to experiment and think independently.</p>
-        <ul class="facts">
-          <li><div><b>Thursdays</b><span><i>10 am – 12 pm</i> · <i>from 14 Jan</i></span></div><em>AED 1,500</em></li>
-        </ul>
-        <a class="link" href="https://airtable.com/appt6WPzzsmXzYoCo/pagDZYzChcJDbNHu8/form" target="_blank" rel="noopener">Register</a>
-      </article>
+    <div class="group"><h2>Programmes</h2><p>Tap a programme to see dates, details and photos.</p></div>
+    <div class="cards">
+      <a class="card" href="little-colony.html"><div class="ph"><img src="img/fairy.jpg" alt="A toddler exploring paint and materials in the studio" loading="lazy" style="object-position:center 40%"></div><h3>The Little Colony</h3><div class="kicker">18 months – 4 years, with a parent</div></a>
+      <a class="card" href="after-school.html"><div class="ph"><img src="img/painting.jpg" alt="A child painting a large canvas on the studio floor" loading="lazy" style="object-position:center 45%"></div><h3>After-School Studio</h3><div class="kicker">Ages 5 to 11+ · 10 weeks</div></a>
+      <a class="card" href="teen-studio.html"><div class="ph"><img src="img/white-sculptures.jpg" alt="Plaster sculptures in progress on a paint-covered table" loading="lazy" style="object-position:center 70%"></div><h3>Teen Studio</h3><div class="kicker">Ages 15+ · 6 sessions</div></a>
+      <a class="card" href="homeschool.html"><div class="ph"><img src="img/homeschool.jpg" alt="A painted papier-mâché sculpture, with a child painting at the studio table" loading="lazy" style="object-position:center"></div><h3>Homeschool Studio</h3><div class="kicker">For homeschooled children · 6 sessions</div></a>
+      <a class="card" href="saturday-studio.html"><div class="ph"><img src="img/studio-evening.jpg" alt="The studio lit up in the evening, seen through its glass front" loading="lazy" style="object-position:center"></div><h3>Saturday Studio</h3><div class="kicker">Mornings for all ages · evenings for adults</div></a>
+      <a class="card" href="birthdays-events.html"><div class="ph"><img src="img/pour.jpg" alt="A vivid acrylic pour painting made in the studio" loading="lazy" style="object-position:center"></div><h3>Birthdays &amp; Events</h3><div class="kicker">Private studio experiences</div></a>
     </div>
   </div>
 </section>
 
-<div class="paint" aria-hidden="true"></div>
-<section class="dark" id="experiences">
-  <div class="wrap">
-    <div class="group"><h2>Studio Experiences</h2></div>
-    <div class="wide r r-32"><img src="img/studio-evening.jpg" alt="The studio lit up in the evening, seen through its glass front" loading="lazy"></div>
-    <div class="slots">
-      <div class="slot">
-        <div class="kicker">All ages · under 10s with an adult</div>
-        <h3>Saturday Morning Studio</h3>
-        <p class="body">An artist-led morning where children and grown-ups make art side by side.</p>
-        <ul class="facts"><li><div><b>Saturdays</b><span><i>10:30 am – 12 pm</i></span></div><em>AED 180</em></li></ul>
-        <a class="btn" href="https://airtable.com/appt6WPzzsmXzYoCo/pagmpK7M0VfYqUqRU/form" target="_blank" rel="noopener">Book a morning</a>
-      </div>
-      <div class="slot">
-        <div class="kicker">Adults 18+</div>
-        <h3>Saturday Evening Studio</h3>
-        <p class="body">An artist-led evening for adults. Everyone makes their own work, not a copy.</p>
-        <ul class="facts"><li><div><b>Saturdays</b><span><i>6–8 pm</i></span></div><em>AED 220</em></li></ul>
-        <a class="btn" href="https://airtable.com/appt6WPzzsmXzYoCo/pagmpK7M0VfYqUqRU/form" target="_blank" rel="noopener">Book an evening</a>
-      </div>
-    </div>
-    <p class="small" style="margin-top:36px">From 23 January · per person · materials included</p>
-  </div>
-</section>
-
-<section id="philosophy">
-  <div class="wrap philo">
-    <div class="pic r r-45"><img style="object-position:center 35%" src="img/saadia-teaching.jpg" alt="Saadia Shatila working alongside a young artist in the studio" loading="lazy"></div>
+<section class="compact" id="philosophy" style="padding-top:0">
+  <div class="wrap philo-c">
+    <img src="img/saadia-teaching.jpg" alt="Saadia Shatila working alongside a young artist in the studio" loading="lazy">
     <div>
       <blockquote>I teach techniques without prescribing expression.</blockquote>
       <p class="body">My approach to art education balances artistic guidance with creative freedom. I introduce materials, techniques and artistic propositions while encouraging each child to develop their own ideas and individual artistic language.</p>
@@ -345,17 +70,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="exhibition" style="padding-top:0">
-  <div class="wrap exhib">
-    <div class="pic r r-43 tape tilt-r"><img style="object-position:center 55%" src="img/sculptures.jpg" alt="Finished papier-mâché sculptures in front of the studio mural" loading="lazy"></div>
-    <div>
-      <h2>From studio to exhibition.</h2>
-      <p class="body" style="margin-top:18px">At the end of each After-School Studio term, young artists take part in a curated exhibition, experiencing what it means to be an artist and sharing their creative journey with family and friends.</p>
-    </div>
-  </div>
-</section>
-
-<section id="voices" style="padding-top:0">
+<section class="compact" id="voices" style="padding-top:0">
   <div class="wrap voice">
     <div class="kicker">Kind words</div>
     <blockquote>
@@ -366,29 +81,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="archive" style="padding-top:0">
-  <div class="wrap">
-    <div class="group"><h2>Studio Archive</h2></div>
-    <div class="wall" id="arch" aria-label="Studio archive"></div>
-  </div>
-</section>
-
-<section id="events" style="padding-top:0">
-  <div class="wrap">
-    <div class="group"><h2>Events &amp; Collaborations</h2></div>
-    <div class="events">
-      <div class="pic r r-32 tape tape-r"><img src="img/pour.jpg" alt="A vivid acrylic pour painting made in the studio" loading="lazy"></div>
-      <div>
-        <div class="erow"><h3>Birthdays</h3><p>Private, two-hour studio experiences.</p><span class="links"><a class="link" href="https://airtable.com/appt6WPzzsmXzYoCo/pagOz9lz6UJaqpVtt/form" target="_blank" rel="noopener">Ages 5+</a><a class="link" href="https://airtable.com/appt6WPzzsmXzYoCo/pagBZQwdhXB251A6B/form" target="_blank" rel="noopener">Ages 2–4</a></span></div>
-        <div class="erow"><h3>Private events</h3><p>Art experiences personalised for your occasion.</p><a class="link" data-wa="Hello! I'd like to ask about a private event." href="#visit">Enquire</a></div>
-        <div class="erow"><h3>Schools</h3><p>Studio visits and art projects for schools.</p><a class="link" data-wa="Hello! I'm contacting you on behalf of a school." href="#visit">Enquire</a></div>
-        <div class="erow"><h3>Corporate collaborations</h3><p>Creative projects with companies and brands.</p><a class="link" data-wa="Hello! I'd like to discuss a corporate collaboration." href="#visit">Enquire</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="gift" style="padding-top:0">
+<section class="compact" id="gift" style="padding-top:0">
   <div class="wrap gift">
     <img src="img/giftcard-front.jpg" alt="The Art Colony Gift Card" loading="lazy">
     <div class="txt">
@@ -398,8 +91,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
   </div>
 </section>
-
-<section class="visit" id="visit">
+<section class="visit compact" id="visit">
   <div class="wrap vgrid">
     <div class="pic r r-43"><img style="object-position:center 75%" src="img/windows.jpg" alt="Inside the studio, looking out onto Al Raha Canal" loading="lazy"></div>
     <div>
@@ -439,7 +131,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div>
 
 <a class="wa" data-wa="Hello! I'd like to know more about The Art Colony." href="#visit" aria-label="WhatsApp The Art Colony">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg><span>WhatsApp</span>
 </a>
 
 <script>
@@ -447,23 +139,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   const WA = 'https://wa.me/971552412021?text=';
   document.querySelectorAll('[data-wa]').forEach(a => { a.href = WA + encodeURIComponent(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
   const menu = document.querySelector('.menu');
-  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.removeAttribute('open')));
+  if (menu) menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.removeAttribute('open')));
+  const lb = document.getElementById('lb');
+  if (lb) { document.querySelectorAll('.wall img').forEach(i => i.addEventListener('click', () => { lb.querySelector('img').src = i.src; lb.classList.add('on'); })); lb.addEventListener('click', () => lb.classList.remove('on')); addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); }); }
 
-  const arch = [
-    ['mushrooms.jpg','Costume, cardboard and play'],
-    ['w-beans.jpg','Seeds, beans and glue'],
-    ['sculptures.jpg','Papier-mâché creatures'],
-    ['w-fabric.jpg','Fabric collage on a cardboard form'],
-    ['toddler-wall.jpg','Cardboard wall installation, The Little Colony'],
-    ['w-cat.jpg','A cardboard cat'],
-    ['w-red.jpg','Painting a papier-mâché creature'],
-    ['little-colony.jpg','Shells, stones and clay'],
-    ['w-dough.jpg','Playdough and bottle caps'],
-    ['easel.jpg','Collaborative wall drawing'],
-    ['construction.jpg','Cardboard architecture']
-  ];
-  const el = document.getElementById('arch');
-  el.innerHTML = arch.map(([f,c]) => `<figure><img src="img/${f}" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
 
   const stay = document.getElementById('stay'), KEY = 'tac-stay2';
   const FORM = 'https://airtable.com/appt6WPzzsmXzYoCo/pagpcfjJW2zvKMV9V/form';
