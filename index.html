@@ -79,6 +79,7 @@ header .btn{min-height:42px;padding:0 18px;font-size:15px}
 .feature.flip .pic{order:2}
 .feature .txt{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
 .pic img{border-radius:3px}
+h1,h2,h3{text-wrap:balance}
 .pic{position:relative}
 .tape::before{content:"";position:absolute;z-index:2;top:-11px;left:50%;width:92px;height:24px;transform:translateX(-50%) rotate(-3deg);background:rgba(236,226,198,.85);box-shadow:0 1px 2px rgba(0,0,0,.15);pointer-events:none}
 .tape-r::before{left:78%;transform:translateX(-50%) rotate(5deg)}
@@ -375,7 +376,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap gift">
     <img src="img/giftcard-front.jpg" alt="The Art Colony Gift Card" loading="lazy">
     <div class="txt">
-      <h2>The Art Colony Gift Card</h2>
+      <h2><span style="white-space:nowrap">The Art Colony</span> <span style="white-space:nowrap">Gift Card</span></h2>
       <p class="body">A creative gift for any occasion. Any amount from AED 180, valid 12 months.</p>
       <a class="btn" data-wa="Hello! I'd like to order a Gift Card." href="#visit">Order a Gift Card</a>
     </div>
