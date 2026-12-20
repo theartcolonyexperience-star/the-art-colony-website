@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <header>
@@ -48,7 +48,7 @@
 <section class="compact">
   <div class="wrap">
     <div class="group"><h2>In the studio</h2></div>
-    <div class="wall"><figure><img src="img/w/lc-pumpkin.jpg" alt="The Little Colony at The Art Colony" width="677" height="900"></figure><figure><img src="img/w/lc-bears.jpg" alt="The Little Colony at The Art Colony" width="677" height="900"></figure><figure><img src="img/w/little-colony.jpg" alt="The Little Colony at The Art Colony" width="678" height="900"></figure><figure><img src="img/w/lc-clay.jpg" alt="The Little Colony at The Art Colony" width="677" height="900"></figure><figure><img src="img/w/lc-easel.jpg" alt="The Little Colony at The Art Colony" width="677" height="900"></figure><figure><img src="img/w/toddler-wall.jpg" alt="The Little Colony at The Art Colony" width="678" height="900"></figure></div>
+    <div class="wall"><figure><img src="img/w/lc-pumpkin.jpg" alt="" width="542" height="720"></figure><figure><img src="img/w/lc-bears.jpg" alt="" width="542" height="720"></figure><figure><img src="img/w/little-colony.jpg" alt="" width="542" height="720"></figure><figure><img src="img/w/w-beans.jpg" alt="" width="670" height="720"></figure><figure><img src="img/w/lc-clay.jpg" alt="" width="542" height="720"></figure><figure><img src="img/w/w-dough.jpg" alt="" width="720" height="538"></figure><figure><img src="img/w/lc-easel.jpg" alt="" width="542" height="720"></figure><figure><img src="img/w/toddler-wall.jpg" alt="" width="542" height="720"></figure></div>
   </div>
 </section>
 
@@ -59,6 +59,7 @@
   </div>
 </section>
 
+<section class="join" id="stay-in-touch"><div class="wrap"><div><h2>Stay in touch</h2><p>New programmes, Saturday studio experiences, exhibitions and special events.</p></div><form class="join-f"><input type="email" required placeholder="Your email" aria-label="Your email" autocomplete="email"><button class="btn" type="submit">Sign up</button></form></div></section>
 <div class="paint" aria-hidden="true"></div>
 <footer><div class="wrap"><span>© The Art Colony Events L.L.C.</span><a class="link" href="https://airtable.com/appt6WPzzsmXzYoCo/pagpcfjJW2zvKMV9V/form" data-stay>Stay in touch</a><span>Al Raha Canal, Abu Dhabi</span></div></footer>
 
@@ -112,6 +113,7 @@
     window.open(FORM + '?prefill_Email=' + encodeURIComponent(em), '_blank', 'noopener');
     done();
   });
+  document.querySelectorAll('.join-f').forEach(f => f.addEventListener('submit', e => { e.preventDefault(); window.open(FORM + '?prefill_Email=' + encodeURIComponent(f.querySelector('input').value.trim()), '_blank', 'noopener'); }));
   document.querySelectorAll('[data-stay]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); seen = false; show(); }));
   addEventListener('keydown', e => { if (e.key === 'Escape' && stay.classList.contains('on')) done(); });
 }
