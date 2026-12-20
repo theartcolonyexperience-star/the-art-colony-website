@@ -250,3 +250,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .more .card .ph::after{display:none}
 .more .card h3{font-size:16px;margin-top:4px}
 @media(max-width:800px){.more{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.vmore{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:36px;max-width:900px}
+.vmore figure{margin:0}
+.vmore blockquote{font-size:18px;line-height:1.5;max-width:none}
+.vmore figcaption{margin-top:10px;color:var(--mute);font-size:14px}
+@media(max-width:700px){.vmore{grid-template-columns:1fr;gap:22px;margin-top:28px}}
